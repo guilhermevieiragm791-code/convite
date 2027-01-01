@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Você está convidado para comemorar minha formatura em Informática e meu aniversário.">
+  <title>Convite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="intro" id="intro">
+    <div class="boot-window">
+      <div class="boot-top"><span class="lights"><i></i><i></i><i></i></span><span>CONVITE.EXE</span><span>v2027</span></div>
+      <div class="boot-content">
+        <div class="boot-logo">&lt;<b>/</b>&gt;</div>
+        <p class="boot-kicker">SISTEMA DE CELEBRAÇÃO</p>
+        <h1>UMA CONQUISTA.<br><em>UM NOVO NÍVEL.</em></h1>
+        <div class="loading-track"><span></span></div>
+        <p class="boot-status" id="bootStatus">CARREGANDO MOMENTO ESPECIAL...</p>
+        <button class="open-button" id="openInvite" type="button">INICIAR CONVITE <span>↗</span></button>
+      </div>
+      <div class="boot-footer"><span>INFORMÁTICA // 2027</span><span>ACESSO AUTORIZADO <b>●</b></span></div>
+    </div>
+    <p class="intro-hint">UMA MENSAGEM ESPECIAL ESTÁ ESPERANDO POR VOCÊ</p>
+  </div>
+  <div class="site" id="site" aria-hidden="true">
+    <header class="nav">
+      <a class="logo" href="#home"><span>&lt;/&gt;</span> CONVITE<span class="logo-red">.EXE</span></a>
+      <div class="nav-actions">
+        <a class="nav-link" href="#detalhes">VER DETALHES <b>↘</b></a>
+      </div>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <div class="status"><span></span> UM EVENTO ESPECIAL FOI DESBLOQUEADO</div>
+          <p class="overline">VOCÊ FOI CONVOCADO PARA</p>
+          <h2>O PRÓXIMO<br><span>NÍVEL</span><i>.</i></h2>
+          <p class="hero-text">Depois de muito esforço, chegou a hora de comemorar. Quero você comigo nessa conquista!</p>
+          <a class="main-cta" href="#detalhes">VER MEU CONVITE <span>↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="ring ring-1"></div><div class="ring ring-2"></div><div class="ring ring-3"></div>
+          <div class="chip"><span class="chip-small">SYSTEM</span><strong>&lt;/<b>&gt;</b></strong><span class="chip-bottom">INFORMÁTICA</span></div>
+          <span class="float-code code-a">0101<br>1100<br>0011</span>
+          <span class="float-code code-b">HELLO<br>FUTURE();</span>
+          <span class="spark spark-a">✳</span><span class="spark spark-b">✳</span>
+        </div>
+        <div class="hero-index"><span>01</span> — UMA NOVA HISTÓRIA COMEÇA</div>
+      </section>
+      <section class="message section-pad">
+        <div class="section-number">01 / A CONQUISTA</div>
+        <div class="message-layout">
+          <div class="message-main">
+            <p class="red-label">CHECKPOINT ALCANÇADO</p>
+            <h2>NÍVEL<br><span>DESBLOQUEADO.</span></h2>
+          </div>
+        </div>
+      </section>
+      <section class="details section-pad" id="detalhes">
+        <div class="section-number">02 / SERVIDOR DO EVENTO</div>
+        <div class="details-heading"><div><p class="red-label">SAVE THE DATE</p><h2>ANOTA<br><span>AÍ.</span></h2></div></div>
+        <div class="event-panel">
+          <div class="event-date">
+            <span class="date-month">JANEIRO</span>
+            <strong>12</strong>
+            <span class="date-day">A PARTIR DAS 19H</span>
+          </div>
+          <div class="event-info">
+            <div class="info-row"><span>LOCALIZAÇÃO</span><strong>PIZZARIA O GORDINHO</strong></div>
+            <div class="info-row"><span>TIPO DE EVENTO</span><strong>FORMATURA + ANIVERSÁRIO</strong></div>
+            <div class="info-row"><span>MISSÃO</span><strong>COMEMORAR ESSA RESENHA</strong></div>
+            <div class="event-stamp">VOCÊ<br>É MEU<br>CONVIDADO<span>✳</span></div>
+          </div>
+        </div>
+        <p class="date-footnote">12 DE JANEIRO • ÀS 19 HORAS • PIZZARIA O GORDINHO</p>
+      </section>
+      <section class="countdown-section">
+        <p class="red-label">CONTAGEM REGRESSIVA</p>
+        <h2>O GRANDE DIA<br><span>ESTÁ CHEGANDO.</span></h2>
+        <div class="countdown" aria-label="Contagem regressiva para o evento">
+          <div><strong id="days">--</strong><span>DIAS</span></div>
+          <b>:</b><div><strong id="hours">--</strong><span>HORAS</span></div>
+          <b>:</b><div><strong id="minutes">--</strong><span>MINUTOS</span></div>
+          <b>:</b><div><strong id="seconds">--</strong><span>SEGUNDOS</span></div>
+        </div>
+        <p class="countdown-note" id="countdownNote">PREPARE-SE PARA COMEMORAR.</p>
+      </section>
+      <section class="closing">
+        <div class="closing-symbol">&lt;/&gt;</div>
+        <p class="red-label">ÚLTIMA ETAPA: SUA PRESENÇA</p>
+        <h2>O DIPLOMA VEM,<br><span>A RESENHA TAMBÉM!</span></h2>
+        <p>Missão concluída, diploma garantido e agora é hora de fazer história nessa resenha!</p>
+        <a href="#home" class="back-home">VOLTAR AO TOPO ↑</a>
+      </section>
+    </main>
+    <footer><span>&lt;/&gt; CONVITE.EXE</span><span>FEITO PARA CELEBRAR.</span></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
